@@ -1,0 +1,160 @@
+.section {
+  background-color: #0b0213; /* Same dark purple as hero */
+  padding: 80px 0;
+  text-align: center;
+  overflow: hidden;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #4c1d95; /* Purple badge */
+  color: #fff;
+  padding: 6px 16px;
+  border-radius: 100px;
+  border: 1px solid #fbcfe8;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  margin-bottom: 1.5rem;
+}
+
+.badgeIcon {
+  color: #fca5a5; /* Orange/Coral icon */
+}
+
+.title {
+  font-family: 'Serif', 'Georgia', serif;
+  font-size: 4rem;
+  color: #fff;
+  margin-bottom: 4rem;
+  font-weight: 800;
+}
+
+/* MARQUEE LOGIC */
+.marqueeContainer {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  /* Fades out the edges for a smoother look */
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 10%,
+    black 90%,
+    transparent
+  );
+}
+
+.marqueeTrack {
+  display: flex;
+  width: max-content;
+  gap: 15px;
+  animation: scroll 40s linear infinite;
+}
+
+.serviceTag {
+  white-space: nowrap;
+  color: #fff;
+  border: 1px solid rgba(251, 207, 232, 0.4);
+  padding: 12px 30px;
+  border-radius: 100px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: border-color 0.3s ease;
+}
+
+.serviceTag:hover {
+  border-color: #fbcfe8;
+  background-color: rgba(251, 207, 232, 0.05);
+}
+
+/* ... keep previous marquee and header styles ... */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columns on desktop */
+  gap: 25px;
+  margin-top: 60px;
+  padding: 0 5%;
+}
+
+.card {
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(251, 207, 232, 0.1);
+  border-radius: 20px;
+  padding: 40px;
+  text-align: left;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(251, 207, 232, 0.4);
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.iconBox {
+  background-color: #fbcfe8; /* Light pink icon background */
+  width: 50px;
+  height: 50px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: #0b0213; /* Dark icon color */
+  margin-bottom: 25px;
+}
+
+.cardTitle {
+  font-family: 'Serif', 'Georgia', serif;
+  font-size: 1.8rem;
+  color: #fff;
+  margin-bottom: 15px;
+  line-height: 1.2;
+}
+
+.cardDesc {
+  color: #a1a1aa; /* Muted text color */
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Responsive Layout */
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns on tablets */
+  }
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr; /* 1 column on mobile */
+    padding: 0 20px;
+  }
+  
+  .card {
+    padding: 30px;
+  }
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    /* Moves back by half the total width (the length of one full set) */
+    transform: translateX(-50%);
+  }
+}
+
+/* Mobile Adjustments */
+@media (max-width: 768px) {
+  .title {
+    font-size: 2.5rem;
+  }
+  .marqueeTrack {
+    animation-duration: 25s; /* Faster on mobile since distance is shorter */
+  }
+}

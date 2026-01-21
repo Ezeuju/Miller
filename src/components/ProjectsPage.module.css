@@ -1,0 +1,155 @@
+.pageWrapper {
+  background-color: #0b0213;
+  color: white;
+  min-height: 100vh;
+}
+
+.hero {
+  padding: 100px 5% 60px;
+  text-align: left;
+}
+
+.mainTitle {
+  font-family: 'Serif', 'Georgia', serif;
+  font-size: clamp(3rem, 10vw, 6rem);
+  font-weight: 800;
+  line-height: 1;
+  margin-bottom: 20px;
+  width: 100%;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+}
+
+.tagline {
+  font-size: 1.2rem;
+  color: #d1d5db;
+  line-height: 1.6;
+  max-width: 600px;
+}
+
+.gridSection {
+  padding: 40px 5% 100px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.projectCard {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0%, rgba(255, 255, 255, 0) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 40px;
+  padding: 60px 40px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Purple Glow behind image */
+.projectCard::after {
+  content: '';
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, rgba(94, 42, 132, 0.3) 0%, transparent 70%);
+  transform: translate(-50%, -50%);
+  z-index: 0;
+  pointer-events: none;
+}
+
+.imageContainer {
+  position: relative;
+  z-index: 1;
+  margin-bottom: 40px;
+}
+
+.mockup {
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 20px 30px rgba(0,0,0,0.5));
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+}
+
+.projectTitle {
+  font-family: 'Serif', 'Georgia', serif;
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.projectSubtitle {
+  color: #a1a1aa;
+  margin-bottom: 30px;
+}
+
+.viewLink {
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 2px solid white;
+  padding-bottom: 5px;
+  width: fit-content;
+}
+
+.linkIcon {
+  transform: rotate(-45deg);
+}
+
+.ctaSection {
+  padding: 100px 5%;
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.ctaTitle {
+  font-family: 'Serif', 'Georgia', serif;
+  font-size: 3rem;
+  margin-bottom: 30px;
+}
+
+.talkBtn {
+  background-color: #b57199;
+  color: white;
+  border: none;
+  padding: 15px 35px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 auto;
+  cursor: pointer;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Add this to ProjectsPage.module.css if you want the first project to be 'Featured' */
+.projectCard:first-child {
+  grid-column: span 2;
+}
+
+@media (max-width: 1024px) {
+  .projectCard:first-child {
+    grid-column: span 1;
+  }
+}

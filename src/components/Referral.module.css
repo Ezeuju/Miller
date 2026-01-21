@@ -1,0 +1,98 @@
+.container {
+  background: radial-gradient(circle at left, #4c1d95 0%, #0b0213 100%);
+  padding: 100px 5%;
+  color: white;
+  overflow: hidden;
+}
+
+.contentWrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.imageSide {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.illustration {
+  width: 100%;
+  max-width: 450px;
+  height: auto;
+  /* Adds a subtle floating animation */
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+.textSide {
+  flex: 1.2;
+  text-align: left;
+}
+
+.title {
+  font-family: 'Serif', 'Georgia', serif;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  line-height: 1.2;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+}
+
+.description {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #d1d5db;
+  margin-bottom: 2.5rem;
+  max-width: 550px;
+}
+
+.earnBtn {
+  background-color: #b57199;
+  color: white;
+  border: none;
+  padding: 1rem 2.5rem;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.earnBtn:hover {
+  transform: scale(1.05);
+  background-color: #a35d86;
+}
+
+.icon {
+  font-size: 1.2rem;
+}
+
+/* Responsive for Mobile */
+@media (max-width: 968px) {
+  .contentWrapper {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .textSide {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .illustration {
+    max-width: 300px;
+  }
+}

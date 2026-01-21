@@ -1,0 +1,86 @@
+.processSection {
+  background-color: #5e2a84; /* Main purple background */
+  padding: 100px 5%;
+  text-align: center;
+  color: white;
+}
+
+.header {
+  margin-bottom: 60px;
+  position: relative;
+  display: inline-block;
+}
+
+.mainTitle {
+  font-family: 'Serif', 'Georgia', serif;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 800;
+  position: relative;
+}
+
+.sparkleIcon {
+  position: absolute;
+  top: -20px;
+  right: -40px;
+  font-size: 2rem;
+  /* You can replace this with a real SVG/Icon for the 'lines' effect */
+}
+
+.processContainer {
+  display: flex;
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: #2e1044; /* Darker purple for the card group */
+  border-radius: 30px;
+  overflow: hidden; /* Clips the corners of the inner cards */
+}
+
+.processCard {
+  flex: 1;
+  padding: 60px 40px;
+  text-align: left;
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+  transition: background-color 0.3s ease;
+}
+
+.processCard:last-child {
+  border-right: none;
+}
+
+.processCard:hover {
+  background-color: #3b1556;
+}
+
+.iconWrapper {
+  font-size: 2rem;
+  color: #fbcfe8; /* Soft pink icon color */
+  margin-bottom: 25px;
+}
+
+.stepTitle {
+  font-family: 'Serif', 'Georgia', serif;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.stepDesc {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #e9d5ff;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .processContainer {
+    flex-direction: column;
+    background-color: transparent; /* Remove container background on mobile */
+    gap: 20px;
+  }
+
+  .processCard {
+    background-color: #2e1044;
+    border-radius: 20px;
+    border-right: none;
+  }
+}

@@ -1,0 +1,150 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 5%;
+  background-color: #0b0213;
+  position: sticky;
+  top: 0;
+  z-index: 2000;
+}
+.logo{
+    width: 20%;
+    height: 2vh;
+}
+
+/* Link Styling & Underline Animation */
+.navLink {
+  text-decoration: none;
+  color: #f8e1f4;
+  font-weight: 500;
+  position: relative;
+  padding: 5px 0;
+}
+
+.navLink::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: #fbcfe8; /* Pink color from your button */
+  transition: width 0.3s ease;
+}
+
+.navLink:hover::after {
+  width: 100%;
+}
+
+.earnLink {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Hamburger & Bar Logic */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 1100;
+}
+
+.bar {
+  width: 28px;
+  height: 2px;
+  background-color: #f8e1f4;
+  transition: 0.3s ease;
+}
+
+.bar1 { transform: translateY(8px) rotate(45deg); }
+.bar2 { opacity: 0; }
+.bar3 { transform: translateY(-8px) rotate(-45deg); }
+
+/* Navigation Container */
+.nav {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+/* Desktop vs Mobile Buttons */
+.ctaButtonDesktop {
+  background-color: #fbcfe8;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.ctaButtonMobile { display: none; }
+
+/* --- Mobile Responsive (Slide-in) --- */
+@media (max-width: 1024px) {
+  .hamburger { 
+    display: flex; 
+    position: relative;
+    z-index: 1100; /* Highest level so it's always clickable */
+  }
+  .ctaButtonDesktop { display: none; }
+
+  .nav {
+  position: fixed;
+    top: 0;
+    right: 0;
+    width: 280px;
+    height: 100vh;
+    background-color: #12041d;
+    flex-direction: column;
+    padding: 100px 2rem;
+    gap: 1.5rem;
+    align-items: flex-start;
+    transform: translateX(100%); 
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 1050; /* Above the overlay, below the hamburger */
+    box-shadow: -10px 0 30px rgba(0, 0, 0, 0.5);
+  }
+
+  .navActive {
+    transform: translateX(0); /* Slide in */
+  }
+
+  .ctaButtonMobile {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    background-color: #fbcfe8;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    font-weight: bold;
+    margin-top: 20px;
+  }
+
+  /* Overlay Background */
+  .overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4); /* Dim the background */
+    backdrop-filter: blur(4px);    /* Blur the background */
+    -webkit-backdrop-filter: blur(4px); /* Safari support */
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+    z-index: 1040; /* Below the nav menu */
+  
+  }
+
+  .overlayVisible {
+    opacity: 1;
+    pointer-events: auto;
+  }
+}

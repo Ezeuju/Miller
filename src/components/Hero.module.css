@@ -1,0 +1,256 @@
+.hero {
+  position: relative;
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: radial-gradient(circle at center, #4c1d95 0%, #0b0213 100%);
+  color: #fff;
+  padding: 2rem 1rem;
+  overflow: hidden;
+}
+
+/* Creating the subtle grid pattern */
+.gridOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 50px 50px;
+  pointer-events: none;
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  max-width: 900px;
+}
+
+.title {
+  font-family: 'Serif', 'Georgia', serif; /* Use a bold serif font */
+  font-size: clamp(2.5rem, 8vw, 5rem);
+  line-height: 1.1;
+  font-weight: 800;
+  margin-bottom: 2rem;
+}
+
+.animatedWord {
+  color: #fbcfe8; /* Pink color from image */
+  display: inline-block;
+  animation: fadeInOut 2.5s infinite;
+  text-shadow: 0 0 20px rgba(251, 207, 232, 0.3);
+}
+
+@keyframes fadeInOut {
+  0% { opacity: 0; transform: translateY(10px); }
+  10% { opacity: 1; transform: translateY(0); }
+  90% { opacity: 1; transform: translateY(0); }
+  100% { opacity: 0; transform: translateY(-10px); }
+}
+
+.description {
+  font-size: 1.1rem;
+  color: #d1d5db;
+  line-height: 1.6;
+  max-width: 700px;
+  margin: 0 auto 3rem auto;
+}
+
+.consultBtn {
+  background-color: #b57199;
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 auto;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(181, 113, 153, 0.3);
+}
+.buttonIcon {
+  font-size: 1.2rem;
+  /* If the icon looks slightly off-center, use transform */
+  transform: translateY(-1px); 
+}
+
+/* Fun hover effect: make the arrow tilt when hovering the button */
+.consultBtn:hover .buttonIcon {
+  transform: translate(3px, -3px);
+  transition: transform 0.3s ease;
+}
+
+/* Hover effect: lift and glow */
+.consultBtn:hover {
+  transform: translateY(-2px);
+  background-color: #a35d86;
+  box-shadow: 0 8px 25px rgba(181, 113, 153, 0.5);
+}
+
+/* Click effect: shrink and "press" */
+.consultBtn:active {
+  transform: scale(0.95); /* Shrinks slightly when clicked */
+  background-color: #8e4d73;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  transition: transform 0.1s;
+}
+
+/* Optional: Add a subtle pulse ring on click */
+.consultBtn::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 5px;
+  height: 5px;
+  background: rgba(255, 255, 255, 0.5);
+  opacity: 0;
+  border-radius: 100%;
+  transform: translate(-50%, -50%);
+}
+
+.consultBtn:active::after {
+  animation: ripple 0.4s ease-out;
+}
+
+@keyframes ripple {
+  0% {
+    width: 0;
+    height: 0;
+    opacity: 0.5;
+  }
+  100% {
+    width: 200px;
+    height: 200px;
+    opacity: 0;
+  }
+}
+
+/* Mobile Adjustments */
+@media (max-width: 768px) {
+  .title {
+    font-size: 2.5rem;
+  }
+  .description {
+    font-size: 0.95rem;
+  }
+}
+
+
+/* services */
+
+.servicesContainer {
+  background-color: #5e2a84; /* Deep purple background */
+  padding: 80px 5%;
+  position: relative;
+  color: white;
+}
+
+/* Decorative top edge with dots */
+.topDecoration {
+  position: absolute;
+  top: -20px;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  pointer-events: none;
+}
+
+.scallop {
+  width: 120px;
+  height: 40px;
+  background-color: #5e2a84;
+  border-radius: 50% 50% 0 0;
+  position: relative;
+}
+
+.scallop::after {
+  content: '••••';
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #fbcfe8;
+  letter-spacing: 5px;
+  font-size: 20px;
+}
+
+.grid {
+  display: flex;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.serviceCard {
+  flex: 1;
+  padding: 20px;
+}
+
+.iconWrapper {
+  background-color: #f8e1f4; /* Light pink background for icon */
+  width: 50px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+
+.icon {
+  font-size: 2rem;
+  color: #5e2a84;
+}
+
+.title {
+  font-family: 'Serif', 'Georgia', serif;
+  font-size: 3rem;
+  line-height: 1.1;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  text-shadow: 2px 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.description {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #e9d5ff;
+  max-width: 500px;
+}
+
+/* Vertical Line Divider */
+.divider {
+  width: 1px;
+  height: 400px;
+  background: linear-gradient(transparent, rgba(255, 255, 255, 0.2), transparent);
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 900px) {
+  .grid {
+    flex-direction: column;
+    text-align: left;
+  }
+
+  .divider {
+    display: none;
+  }
+
+  .title {
+    font-size: 2.2rem;
+  }
+}
