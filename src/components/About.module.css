@@ -30,7 +30,7 @@
 /* Story Section with Topographic Pattern */
 .storySection {
   background-color: #0b0213;
-  background-image: url('../images/topography-pattern.svg'); /* Use a subtle dark pattern */
+
   background-size: cover;
   padding: 100px 10%;
 }
@@ -55,13 +55,15 @@
 
 /* Team Grid */
 .teamSection {
-  padding: 100px 5%;
+
   background-color: #0b0213;
+  
 }
 
 .teamHeader {
   text-align: left;
   margin-bottom: 50px;
+  margin-left: 4rem;
   letter-spacing: 4px;
   font-weight: bold;
 }
@@ -108,7 +110,7 @@
 .bottomCta {
   padding: 120px 5%;
   text-align: left;
-  background-image: url('../images/cta-bg-pattern.svg');
+  
   background-color: #0b0213;
 }
 

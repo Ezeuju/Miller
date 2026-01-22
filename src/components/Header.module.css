@@ -4,6 +4,7 @@
   justify-content: space-between;
   padding: 1rem 5%;
   background-color: #0b0213;
+ 
   position: sticky;
   top: 0;
   z-index: 2000;
@@ -74,7 +75,7 @@
 
 /* Desktop vs Mobile Buttons */
 .ctaButtonDesktop {
-  background-color: #fbcfe8;
+  background-color: #b2126d;
   border: none;
   padding: 10px 20px;
   border-radius: 12px;

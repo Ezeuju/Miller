@@ -113,7 +113,7 @@ const ServicesPage = () => {
       <section className={styles.cta}>
         <h2>Ready to build something amazing?</h2>
         <button className={styles.talkBtn}>
-          <LuSend /> Schedule a Consultation
+          <LuSend /> <a href="/contact">Schedule a Consultation </a> 
         </button>
       </section>
     </main>

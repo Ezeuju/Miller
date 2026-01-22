@@ -56,7 +56,7 @@ const Home = () => {
         </p>
 
         <button className={styles.consultBtn}>
-        <LuSend className={styles.buttonIcon} /> Schedule a free consultation
+        <LuSend className={styles.buttonIcon} /><a href="/contact">Schedule a free consultation</a> 
         </button>
       </div>
     </section>

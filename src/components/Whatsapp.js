@@ -6,8 +6,8 @@ const WhatsAppIcon = () => {
   const [showTooltip, setShowTooltip] = useState(true);
 
   // Phone number in international format (without + or 00)
-  const phoneNumber = "2342012912237"; 
-  const message = "Hello MacTavis! I'd like to inquire about your services.";
+  const phoneNumber = "2347019192961"; 
+  const message = "Hello! I'd like to inquire about your services.";
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
 
   useEffect(() => {

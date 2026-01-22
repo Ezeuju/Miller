@@ -24,7 +24,7 @@ const FAQ = () => {
         <h2 className={styles.title}>Frequently asked questions</h2>
         <p className={styles.subtitle}>Contact us if you have any questions.</p>
         <button className={styles.talkBtn}>
-          <LuSend className={styles.icon} /> Let's talk
+          <LuSend className={styles.icon} /> <a href="/contact"> SLet's talk </a> 
         </button>
       </div>
 

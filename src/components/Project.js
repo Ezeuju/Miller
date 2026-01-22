@@ -89,7 +89,7 @@ const ProjectsPage = () => {
       <section className={styles.ctaSection}>
         <h2 className={styles.ctaTitle}>Ready to be our next success story?</h2>
         <button className={styles.talkBtn}>
-          <LuSend /> Start a Project
+          <LuSend /> <a href="/contact">Start a Project</a> 
         </button>
       </section>
     </main>

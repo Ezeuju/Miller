@@ -1,21 +1,32 @@
 import React from 'react';
-import styles from './About.module.css';
+import styles from '../components/About.module.css';
 import { LuSend, LuSparkles } from "react-icons/lu";
+import Header from "../components/Header";
+import Footer from "../components/Footer";
+import WhatsAppIcon from '../components/Whatsapp';
 
 // Import Team Images (Add your local paths here)
-import gbolade from "../images/team/gbolade.png";
-import adesuwa from "../images/team/adesuwa.png";
-import macdonald from "../images/team/macdonald.png";
+import uju from "../images/uju.jpeg";
+import wiz from "../images/wiz.jpeg";
+import fred from "../images/fred.jpeg";
+import john from "../images/john.jpeg";
+import chi from "../images/chi.jpeg";
+import goodluck from "../images/goodluck.jpeg";
 
 const About = () => {
   const team = [
-    { name: "Gbolade Ogunfowote", role: "Founder & Managing Director", img: gbolade },
-    { name: "Adesuwa Osawaye", role: "HR & Admin Officer", img: adesuwa },
-    { name: "MacDonald Chika", role: "Engineering Manager", img: macdonald },
+    { name: "Ezechukwu Christiana", role: "Founder & Managing Director", img: uju },
+    { name: "Wisdom Ezeogu", role: "Chief Technical Officer", img: wiz },
+    { name: "Fred Obarafor", role: "Technical Lead/Mobile Applications", img: fred },
+    { name: "Ahiakwo John", role: "Technical Lead/Software Applications", img: john },
+    { name: "Goodluck Michael", role: "Technical Lead/Back-end Infrasture", img: goodluck },
+    { name: "Chiemena Augustine", role: "Technical Lead/Frontend Infrasture", img: chi }
     // Add more team members here...
   ];
 
   return (
+    <div>
+        <Header />
     <main className={styles.aboutPage}>
       {/* 1. Hero Section */}
       <section className={styles.hero}>
@@ -40,7 +51,7 @@ const About = () => {
           <div className={styles.storyText}>
             <h2>Who are we?</h2>
             <p>
-              Founded in 2015, we are a leading software development company committed to 
+              Founded in 2020, we are a leading software development company committed to 
               delivering innovative, user-centered tech solutions. Our approach blends 
               cutting-edge technology with design excellence.
             </p>
@@ -82,6 +93,9 @@ const About = () => {
         </button>
       </section>
     </main>
+      <WhatsAppIcon />
+        <Footer />
+    </div>
   );
 };
 

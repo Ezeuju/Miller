@@ -12,10 +12,10 @@ const Footer = () => {
         <div className={styles.columnMain}>
           <h2 className={styles.title}>Need A Tech <br /> Partner For Your <br /> Vision?</h2>
           <button className={styles.talkBtn}>
-            <LuSend className={styles.icon} /> Let's talk
+            <LuSend className={styles.icon} /> <a href="/contact">Let's talk</a> 
           </button>
           <div className={styles.copyright}>
-            <p>© 2015 – 2025 Mactavis Digital.</p>
+            <p>© 2020 – 2025 Miller Creative Digital.</p>
             <p>All rights reserved</p>
           </div>
         </div>
@@ -52,14 +52,14 @@ const Footer = () => {
         <div className={styles.column}>
           <h4 className={styles.heading}>CONTACT US</h4>
           <ul className={styles.contactList}>
-            <li><LuMail /> info@mactavis.com</li>
-            <li><LuPhone /> +44 784 554 5960</li>
-            <li><LuPhone /> +1 415 707 3528</li>
-            <li><LuPhone /> +234 201 291 2237</li>
+            <li><LuMail /> ezeuju1919@gmail.com</li>
+            <li><LuPhone /> +2347019192961</li>
+            <li><LuPhone /> +2348057559093</li>
+        
           </ul>
           <p className={styles.address}>
-            548 Market Street, PMB 47294 <br />
-            San Francisco, CA 94104, US
+            Suit 10 , Maxxy Plaza, 27 Sars Road, Rumuodumaya <br />
+            PortHarcourt, Nigeria
           </p>
           
           {/* Social Icons */}

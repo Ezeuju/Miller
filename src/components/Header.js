@@ -13,7 +13,7 @@ const Header = () => {
     <>
       <header className={styles.header}>
         <div className={styles.logoContainer}>
-          <img src={identity} alt="Identifymorelogo" className={styles.logo} />
+          <a href='/'><img src={identity} alt="Identifymorelogo" className={styles.logo} /></a>
           <span className={styles.brandName}>Identifymore</span>
         </div>
 
@@ -32,23 +32,25 @@ const Header = () => {
         <nav className={`${styles.nav} ${isMenuOpen ? styles.navActive : ''}`}>
           <Link to="/Projects" onClick={toggleMenu} className={styles.navLink}>Projects</Link>
           <Link to="/servicespage" onClick={toggleMenu} className={styles.navLink}>Services</Link>
-          <Link to="/blog" onClick={toggleMenu} className={styles.navLink}>Blog</Link>
+          {/* <Link to="/blog" onClick={toggleMenu} className={styles.navLink}>Blog</Link> */}
           <Link to="/about" onClick={toggleMenu} className={styles.navLink}>About Us</Link>
           <Link to="/contact" onClick={toggleMenu} className={styles.navLink}>Contact</Link>
-          <Link to="/careers" onClick={toggleMenu} className={styles.navLink}>Careers</Link>
-          <Link to="/earn" className={`${styles.navLink} ${styles.earnLink}`} onClick={toggleMenu}>
-            <span>💎</span> Earn
-          </Link>
+          {/* <Link to="/careers" onClick={toggleMenu} className={styles.navLink}>Careers</Link> */}
+          {/* <Link to="/earn" className={`${styles.navLink} ${styles.earnLink}`} onClick={toggleMenu}> */}
+            {/* <span>💎</span> Earn */}
+          {/* </Link> */}
           
-          <button className={styles.ctaButtonMobile}>
+         <Link to="/contact" ><button className={styles.ctaButtonMobile}>
             <span>💬</span> Let’s Talk
           </button>
+          </Link>
         </nav>
 
         {/* Desktop CTA */}
-        <button className={styles.ctaButtonDesktop}>
-          <span>💬</span> Let’s Talk
+<button className={styles.ctaButtonDesktop}>
+          <span>💬</span> <Link to='/contact'>Let’s Talk</Link>
         </button>
+        
       </header>
 
       {/* Background Overlay when menu is open */}

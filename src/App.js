@@ -4,6 +4,7 @@ import Home from "./screens/Home"
 import Projects from "./components/Project";
 import ServicesPage from './components/ServicesPage';
 import About from './components/About';
+import Contact from './components/Contact';
 
 
 function App() {
@@ -14,6 +15,7 @@ function App() {
         <Route path="/projects" element={<Projects />} />
         <Route path="/ServicesPage" element={<ServicesPage />} />
         <Route path="/About"  element={<About />} />
+        <Route path="/Contact"  element={<Contact />} />
      
 
       </Routes>
