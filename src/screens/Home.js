@@ -26,12 +26,13 @@ const Home = () => {
   
   const [index, setIndex] = useState(0);
 
-  useEffect(() => {
+ useEffect(() => {
     const timer = setInterval(() => {
       setIndex((prevIndex) => (prevIndex + 1) % words.length);
-    }, 2500); // Changes every 2.5 seconds
+    }, 2500); 
+    
     return () => clearInterval(timer);
-  }, []);
+  }, [words.length]); // <--- Add words.length here
 
   return (
     <div>
@@ -50,7 +51,7 @@ const Home = () => {
         </h1>
 
         <p className={styles.description}>
-          Miller Creative Digital is a team of business-focused product design & development experts. 
+          Miller Creative Studio is a team of business-focused product design & development experts. 
           Our services all converge at one point; bringing our clients' vision to life 
           through design and technology.
         </p>

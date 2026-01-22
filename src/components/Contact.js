@@ -1,6 +1,6 @@
 import React from 'react';
 import styles from './Contact.module.css';
-import { LuSend, LuPhone, LuMail, LuMessagesSquare, LuCoffee } from "react-icons/lu";
+import { LuSend, LuMail, LuMessagesSquare, LuCoffee } from "react-icons/lu";
 import contact from "../images/contact.webp";
 import Header from "../components/Header";
 import Footer from "../components/Footer";

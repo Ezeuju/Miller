@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import styles from '../components/Header.module.css';
 import { Link } from 'react-router-dom';
 import identity from "../images/identity.png"
-import Projects from "../components/Project"
+// import Projects from "../components/Project"
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);

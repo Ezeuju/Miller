@@ -1,6 +1,6 @@
 import React from 'react';
 import styles from '../components/About.module.css';
-import { LuSend, LuSparkles } from "react-icons/lu";
+import { LuSend } from "react-icons/lu";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import WhatsAppIcon from '../components/Whatsapp';
