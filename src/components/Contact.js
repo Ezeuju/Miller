@@ -76,7 +76,7 @@ const Contact = () => {
             <h2 className={styles.formTitle}>Send us a message</h2>
             <form className={styles.form}>
               <div className={styles.row}>
-                <input type="text" placeholder="First Name" required />
+                <input type="text" placeholder="First Name" required /><br />
                 <input type="text" placeholder="Last Name" required />
               </div>
               <input type="email" placeholder="Email" required />
