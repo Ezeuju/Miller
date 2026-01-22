@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import styles from '../components/Header.module.css';
 import { Link } from 'react-router-dom';
-import identity from "../images/identity.png"
+import millerwhite from "../images/millerwhite.png"
 // import Projects from "../components/Project"
 
 const Header = () => {
@@ -13,8 +13,8 @@ const Header = () => {
     <>
       <header className={styles.header}>
         <div className={styles.logoContainer}>
-          <a href='/'><img src={identity} alt="Identifymorelogo" className={styles.logo} /></a>
-          <span className={styles.brandName}>Identifymore</span>
+          <a href='/'><img src={millerwhite} alt="millerlogo" className={styles.logo} /></a>
+          <span className={styles.brandName}>Miller Logo</span>
         </div>
 
         {/* Hamburger Icon */}
